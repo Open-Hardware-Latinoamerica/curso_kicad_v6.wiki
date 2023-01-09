@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Editor de simbolo.md",
+                "file": "Home.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
@@ -104,7 +104,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Editor de simbolo.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -127,7 +127,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Editor de simbolo.md"
+                "file": "Home.md"
               }
             }
           }
@@ -149,8 +149,8 @@
   },
   "active": "2125afc08d687176",
   "lastOpenFiles": [
-    "Configurar entorno local.md",
     "Editor de simbolo.md",
+    "Configurar entorno local.md",
     "Editor de esquema.md",
     "Suite kicad.md",
     "Editor de PCB.md",
