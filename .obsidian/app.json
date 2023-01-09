@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": "./assets",
+  "showLineNumber": false,
+  "showIndentGuide": true,
+  "showInlineTitle": false
+}
