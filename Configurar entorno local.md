@@ -1,6 +1,6 @@
 ## Crear Carpeta llamada 
 
-componentes_kicad_v6
+*componentes_kicad*
 
 ## Carpetas de bibliotecas
 Necesitamos crear varias carpertas para almacenar las distintintas libreias y plantillas creadas, esta carpetas las vamos a llamar:
@@ -13,12 +13,12 @@ Necesitamos crear varias carpertas para almacenar las distintintas libreias y pl
 ## Crear variables de entorno
 Esto se debe hacer para mantener consistencias al abir el proyecto computadoras distintas, estas varibles las vamos a llamar:
 
-SYMBOL_OHLA
-FOOTPRINT_OHLA
-3DMODEL_OHLA
-TEMPLATE_OHLA
+* SYMBOL_OHLA
+* FOOTPRINT_OHLA
+* 3DMODEL_OHLA
+* TEMPLATE_OHLA
 
 ## Cambiar tema
 
-## Volver a la [Suite kicad](Suite%20kicad.md)
+## Volver a la [[Suite kicad]]
  

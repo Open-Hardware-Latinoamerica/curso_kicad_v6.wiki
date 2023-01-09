@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Editor de PCB.md",
+                "file": "Editor de simbolo.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
@@ -40,7 +40,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "byModifiedTime"
               }
             }
           },
@@ -104,6 +104,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Editor de simbolo.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +126,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "Editor de simbolo.md"
+              }
             }
           }
         ]
@@ -144,17 +147,17 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "8f954adc1987595e",
+  "active": "2125afc08d687176",
   "lastOpenFiles": [
+    "Configurar entorno local.md",
+    "Editor de simbolo.md",
+    "Editor de esquema.md",
+    "Suite kicad.md",
     "Editor de PCB.md",
     "Editor de footprint.md",
     "Archivos de salida.md",
     "Calculadora.md",
     "Crear un modelo 3D.md",
-    "Editor de esquema.md",
-    "Suite kicad.md",
-    "Home.md",
-    "Acerca de mi.md",
-    "Curso kicad V6.md"
+    "Home.md"
   ]
 }
