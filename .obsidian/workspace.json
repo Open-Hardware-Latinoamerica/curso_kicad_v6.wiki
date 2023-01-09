@@ -149,6 +149,8 @@
   },
   "active": "2125afc08d687176",
   "lastOpenFiles": [
+    "test-video.md",
+    "Home.md",
     "Editor de simbolo.md",
     "Configurar entorno local.md",
     "Editor de esquema.md",
@@ -156,8 +158,6 @@
     "Editor de PCB.md",
     "Editor de footprint.md",
     "Archivos de salida.md",
-    "Calculadora.md",
-    "Crear un modelo 3D.md",
-    "Home.md"
+    "Calculadora.md"
   ]
 }
