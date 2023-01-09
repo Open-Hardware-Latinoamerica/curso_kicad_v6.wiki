@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acerca de mi.md",
+                "file": "Editor de PCB.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
@@ -146,15 +146,15 @@
   },
   "active": "8f954adc1987595e",
   "lastOpenFiles": [
-    "Acerca de mi.md",
-    "Curso kicad V6.md",
-    "Home.md",
-    "assets/Seleccion_de_pines 1.svg",
-    "Editor de simbolo.md",
-    "Freecad.md",
     "Editor de PCB.md",
-    "Editor de hoja.md",
-    "Configurar editor de esquema.md",
-    "README.md"
+    "Editor de footprint.md",
+    "Archivos de salida.md",
+    "Calculadora.md",
+    "Crear un modelo 3D.md",
+    "Editor de esquema.md",
+    "Suite kicad.md",
+    "Home.md",
+    "Acerca de mi.md",
+    "Curso kicad V6.md"
   ]
 }

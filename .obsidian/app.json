@@ -5,7 +5,7 @@
   "attachmentFolderPath": "./assets",
   "showLineNumber": false,
   "showIndentGuide": true,
-  "showInlineTitle": false,
+  "showInlineTitle": true,
   "readableLineLength": true,
   "strictLineBreaks": false
 }

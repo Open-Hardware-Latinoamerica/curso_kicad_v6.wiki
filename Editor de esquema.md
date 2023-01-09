@@ -1,8 +1,8 @@
-Este es el lugar donde se trabajara la mitad del tiempo en un proyecto de PCB, aqui se genera todo lo relaciona al circuito del proyecto, se seleccionan los componentes que se usaran incluso se puede [simular circuitos](simular%20circuitos.md) usando NgSpice
+Este es el lugar donde se trabajara la mitad del tiempo en un proyecto de PCB, aqui se genera todo lo relaciona al circuito del proyecto, se seleccionan los componentes que se usaran incluso se puede [[simular circuitos]] usando NgSpice
 
 ## Configuracion del entorno de esquema
 
-Antes de comenzar a trabajar, es necesario configurar el entorno el area de trabajo de nuestro editor equema de esta forma nos preparamos para generar BOM y la documentacion  necesaria con la que debe contar un proyecto de PCB, empecemos con [Configurar editor de esquema](Configurar%20editor%20de%20esquema.md)
+Antes de comenzar a trabajar, es necesario configurar el entorno el area de trabajo de nuestro editor equema de esta forma nos preparamos para generar BOM y la documentacion  necesaria con la que debe contar un proyecto de PCB, empecemos con [[Configurar editor de esquema]]
 
 ## Primero pasos
 
@@ -24,11 +24,11 @@ Antes de dibujar un simbolo nuevo es conveniente averigar si alguien ya lo ha he
 
 ### Dibujar comoponente
 
-Si no se encontro el componente es necesario dibujarlo para esto abrimos el [Editor de simbolo](Editor%20de%20simbolo.md) 
+Si no se encontro el componente es necesario dibujarlo para esto abrimos el [[Editor de simbolo]] 
 
 ## Comenzando a dibujar el esquematico
 
 ### hoja de jerarquia
 
-[Editor de PCB](Editor%20de%20PCB.md) 
+## [[Editor de PCB]] 
 

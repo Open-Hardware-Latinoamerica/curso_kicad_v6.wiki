@@ -68,7 +68,7 @@ De esta foma se garantiza que los componentes se puedan soldar facilmente.
 
 ## [[Acerca de mi]] 
 
-## [[Suit kicad]]
+## Comenzamoc con la [[Suite kicad]]
 
 
 

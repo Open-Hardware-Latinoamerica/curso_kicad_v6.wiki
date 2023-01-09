@@ -11,17 +11,17 @@ La suit de kicad es la entrada principal al programa, siempre debe abrirse al mo
 |Editor de PCB|Editor de placas electronicas|
 |Editor de footprint|Editor y administrador de libria de Footprint|
 |Gerber view| Visor de archivos Gerber|
-|[Conversor de imagen](Conversor%20de%20imagen.md)| Conversor de imagenes a elementos de kicad (Footprint y simbolos)|
+| [[Conversor de imagen]] | Conversor de imagenes a elementos de kicad (Footprint y simbolos)|
 |Calculadora| Herramienta para calculos multiples de diseno|
 |Editor de hoja| Editor de formato de hoja|
-|[Pluging](Pluging.md)| Complementos para hacer funciones adicionales|
+| [[Pluging]] | Complementos para hacer funciones adicionales|
 
 ## Configuracion de entorno
 
 Kicad se puede trabajar de muchas maneras, sin embargo yo explicare la forma que mejor me ha funcionado a mi, principalmente si se realizar trabajos colaborativo, para esto lo primero que debemos hacer es configurar el entorno de trabajo
 
-[Configurar entorno local](Configurar%20entorno%20local.md)
+[[Configurar entorno local]]
 
 Una vez que tenemos configurado completamente el entorno de trabajo 
 
-## Comenzamos con el [Editor de esquema](Editor%20de%20esquema.md)
+## El [[Editor de esquema]]

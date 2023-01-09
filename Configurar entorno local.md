@@ -20,5 +20,5 @@ TEMPLATE_OHLA
 
 ## Cambiar tema
 
-## Volver a la [Suit kicad](Suit%20kicad.md)
+## Volver a la [Suite kicad](Suite%20kicad.md)
  
