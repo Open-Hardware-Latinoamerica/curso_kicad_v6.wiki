@@ -2,7 +2,8 @@
 
 ## Introduccion 
 
-![[assets/video.svg]] Video #1
+![assets/video.svg](assets/video.svg)
+Video #1
 
 ### Porque usar Kicad?
 

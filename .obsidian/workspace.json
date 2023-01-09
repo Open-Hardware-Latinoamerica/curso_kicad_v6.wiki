@@ -104,7 +104,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,9 +125,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Home.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -147,10 +144,10 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "2125afc08d687176",
+  "active": "8f954adc1987595e",
   "lastOpenFiles": [
-    "test-video.md",
     "Home.md",
+    "test-video.md",
     "Editor de simbolo.md",
     "Configurar entorno local.md",
     "Editor de esquema.md",
