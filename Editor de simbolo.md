@@ -2,7 +2,7 @@
 
 ![assets/video.svg](assets/video.svg)
 
-### #Video_4 
+### #Video_5 
 
 * [[#Partes de la ventana de edicion de simbolos.]]
 * [[#Crear nuevo libreria]]

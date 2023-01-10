@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "910ccb9d005bd6e8",
+        "id": "a5515dc245c232e2",
         "type": "tabs",
         "children": [
           {
-            "id": "2125afc08d687176",
+            "id": "e496e8fdd353c16c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -51,7 +51,7 @@
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -147,13 +147,13 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "2125afc08d687176",
+  "active": "e496e8fdd353c16c",
   "lastOpenFiles": [
     "Editor de simbolo.md",
     "Editor de esquema.md",
-    "Configurar entorno local.md",
-    "Suite kicad.md",
     "Configurar editor de esquema.md",
+    "Suite kicad.md",
+    "Configurar entorno local.md",
     "Home.md",
     "Acerca de mi.md",
     "test-video.md",

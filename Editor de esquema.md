@@ -1,7 +1,7 @@
 
 
 ![assets/video.svg](assets/video.svg)
-### #Video_3 
+### #Video_4 
 
 * [[#Configuracion del entorno de esquema]]
 * [[#Primero pasos]]
@@ -56,6 +56,10 @@ Si no se encontro el componente es necesario dibujarlo para esto abrimos el [[Ed
 * Extraer pines de hoja de jerarquia
 
 ### Insertar bibliotecas
+
+* Agregar bibliteca local
+* Agregar biblioteca global
+
 ### Etiquetas locales
 ### Etiquetas de jerarquia
 ### Etiquetas Globales
@@ -63,6 +67,8 @@ Si no se encontro el componente es necesario dibujarlo para esto abrimos el [[Ed
 ### Agregar Texto
 ### Definicion de bus
 ### Uso de bus
+### Anotar simbolos
+
 
 ## [[Editor de PCB]] 
 

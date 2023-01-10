@@ -1,3 +1,7 @@
+![assets/video.svg](assets/video.svg)
+### #Video_3
+
+
 ## Crear Carpeta llamada 
 
 *componentes_kicad*
