@@ -3,7 +3,9 @@
 ## Introduccion 
 
 ![assets/video.svg](assets/video.svg)
-Video #1
+### #Video_1
+
+* Presentacion de kicad y el alcance del curso
 
 ### Porque usar Kicad?
 

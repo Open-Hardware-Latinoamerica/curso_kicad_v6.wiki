@@ -1,5 +1,14 @@
 [Importar simbolo](Importar%20simbolo.md)
 
+![assets/video.svg](assets/video.svg)
+
+### #Video_4 
+
+* [[#Partes de la ventana de edicion de simbolos.]]
+* [[#Crear nuevo libreria]]
+* [[#Crear Simbolo]]
+* 
+
 ## Partes de la ventana de edicion de simbolos. 
 
 ![](https://i.imgur.com/1Mlgmko.png)

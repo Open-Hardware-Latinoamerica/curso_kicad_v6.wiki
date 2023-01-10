@@ -1,3 +1,23 @@
+
+
+![assets/video.svg](assets/video.svg)
+### #Video_3 
+
+* [[#Configuracion del entorno de esquema]]
+* [[#Primero pasos]]
+* [[#Buscar componentes en la web]]
+* [[#Dibujar comoponente]] 
+* Dibujar el esquematico
+	* Insertar bibliotecas
+	* Etiquetas locales
+	* Etiquetas de jerarquia
+	* Etiquetas Globales
+	* Hojas de jerarquia
+	* Agregar Texto
+	* Definicion de bus
+	* Uso de bus
+	* 
+
 Este es el lugar donde se trabajara la mitad del tiempo en un proyecto de PCB, aqui se genera todo lo relaciona al circuito del proyecto, se seleccionan los componentes que se usaran incluso se puede [[simular circuitos]] usando NgSpice
 
 ## Configuracion del entorno de esquema
@@ -26,9 +46,23 @@ Antes de dibujar un simbolo nuevo es conveniente averigar si alguien ya lo ha he
 
 Si no se encontro el componente es necesario dibujarlo para esto abrimos el [[Editor de simbolo]] 
 
-## Comenzando a dibujar el esquematico
+## Dibujar el esquematico
 
-### hoja de jerarquia
+### Hoja de jerarquia
+
+* Proposito de una hoja de jerarquia
+* Insertar hoja de jerarquia
+* Importar hoja de jerarquia
+* Extraer pines de hoja de jerarquia
+
+### Insertar bibliotecas
+### Etiquetas locales
+### Etiquetas de jerarquia
+### Etiquetas Globales
+### Hojas de jerarquia
+### Agregar Texto
+### Definicion de bus
+### Uso de bus
 
 ## [[Editor de PCB]] 
 

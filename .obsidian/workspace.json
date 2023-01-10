@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Editor de esquema.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
@@ -104,6 +104,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Editor de esquema.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +126,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "Editor de esquema.md"
+              }
             }
           }
         ]
@@ -144,17 +147,17 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "8f954adc1987595e",
+  "active": "2125afc08d687176",
   "lastOpenFiles": [
-    "Home.md",
-    "test-video.md",
     "Editor de simbolo.md",
-    "Configurar entorno local.md",
     "Editor de esquema.md",
+    "Configurar entorno local.md",
     "Suite kicad.md",
+    "Configurar editor de esquema.md",
+    "Home.md",
+    "Acerca de mi.md",
+    "test-video.md",
     "Editor de PCB.md",
-    "Editor de footprint.md",
-    "Archivos de salida.md",
-    "Calculadora.md"
+    "Editor de footprint.md"
   ]
 }

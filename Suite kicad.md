@@ -1,3 +1,9 @@
+![assets/video.svg](assets/video.svg)
+### #Video_2
+
+* Suite de kicad
+* Configuracion de entorno de trabajo
+
 ![](assets/Pasted%20image%2020230106161257.png)
 
 La suit de kicad es la entrada principal al programa, siempre debe abrirse al momento de desarrollar un proyecto. desde aqui se puede acceder a todas las herramientas disponibles.
